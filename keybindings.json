@@ -1,0 +1,33 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "shift+cmd+0",
+    "command": "workbench.files.action.collapseExplorerFolders"
+  },
+  {
+    "key": "a",
+    "command": "explorer.newFolder",
+    "when": "filesExplorerFocus && !explorerResourceIsFolder"
+  },
+  {
+    "key": "a",
+    "command": "explorer.newFile",
+    "when": "explorerResourceIsFolder && filesExplorerFocus"
+  },
+  {
+    "key": "shift+h",
+    "command": "workbench.action.previousEditor"
+  },
+  {
+    "key": "alt+cmd+left",
+    "command": "-workbench.action.previousEditor"
+  },
+  {
+    "key": "shift+l",
+    "command": "workbench.action.nextEditor"
+  },
+  {
+    "key": "alt+cmd+right",
+    "command": "-workbench.action.nextEditor"
+  }
+]
